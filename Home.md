@@ -1,12 +1,12 @@
-* 🔍 [Analyse](https://github.com/SanHont/performance-matters-optimized-website/wiki/Analyse)
+* 🔍 [Analyse](https://github.com/SanHont/performance-matters-optimized-website/wiki/🔍-Analyse)
 
-* ✍🏼 [Ontwerpen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Ontwerpen)
+* ✍🏼 [Ontwerpen](https://github.com/SanHont/performance-matters-optimized-website/wiki/✍🏼-Ontwerpen)
 
-* 🛠 [Bouwen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Bouwen)
+* 🛠 [Bouwen](https://github.com/SanHont/performance-matters-optimized-website/wiki/🛠-Bouwen)
 
-* 📲 [Integreren](https://github.com/SanHont/performance-matters-optimized-website/wiki/Integreren)
+* 📲 [Integreren](https://github.com/SanHont/performance-matters-optimized-website/wiki/📲-Integreren)
 
-* 🖲 [Testen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Testen)
+* 🖲 [Testen](https://github.com/SanHont/performance-matters-optimized-website/wiki/🖲-Testen)
 
 * 🌱 [Performance Audit Sander](https://github.com/SanHont/performance-matters-optimized-website/wiki/🌱-Performance-Audit-Sander)
 
