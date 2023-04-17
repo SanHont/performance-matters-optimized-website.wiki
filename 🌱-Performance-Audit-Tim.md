@@ -4,3 +4,18 @@ Voor de performance test heb ik de site van Nike gekozen, dit komt omdat ik hier
 
 Op PageSpeed Insights heb ik een [perfomance test](https://pagespeed.web.dev/analysis/https-www-nike-com-nl-en/41ifrpso4q?form_factor=mobile) gedaan van Nike.
 Hieruit blijkt de performance niet goed is, 25 van de 100. 
+
+
+***
+
+
+## Largest Contentful Paint (LCP)
+
+## Cumulative Layout Shift (CLS)
+
+## First Contentful Paint (FCP)
+
+## Speed Index (SI)
+
+## Total Blocking Time (TBT)
+
