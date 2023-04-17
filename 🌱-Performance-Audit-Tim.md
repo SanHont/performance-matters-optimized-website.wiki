@@ -13,6 +13,8 @@ Hieruit blijkt de performance niet goed is, 25 van de 100.
 
 LCP geeft een indicatie hoelang het duurt voordat het grootste contentblok is weergegeven, dit kan een afbeelding, video, foto's en andere elementen die de meeste ruimte innemen.
 
+Uit de test komt naar voren dat er veel javascript niet gebruikt wordt, dit wordt wel mee geladen wanneer je de site bezoekt hierdoor. Als je dit zou verwijderen gaat de performance al omhoog met 4.6 seconden.
+
 ## Cumulative Layout Shift (CLS)
 
 ## First Contentful Paint (FCP)
