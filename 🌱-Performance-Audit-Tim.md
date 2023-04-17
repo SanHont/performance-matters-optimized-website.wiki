@@ -1,1 +1,6 @@
--
+# Performance Audit 17-04-2023
+
+Voor de performance test heb ik de site van Nike gekozen, dit komt omdat ik hier slechte ervaringen op heb gehad! Het laden van de site duurt altijd heel erg lang en is heel vervelend. 
+
+Op PageSpeed Insights heb ik een [perfomance test](https://pagespeed.web.dev/analysis/https-www-nike-com-nl-en/41ifrpso4q?form_factor=mobile) gedaan van Nike.
+Hieruit blijkt de performance niet goed is, 
