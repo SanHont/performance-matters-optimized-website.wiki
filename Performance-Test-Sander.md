@@ -1,0 +1,1 @@
+https://pagespeed.web.dev/analysis/https-www-artis-nl-nl/0d0bdo06iy?form_factor=mobile
