@@ -17,6 +17,10 @@ Uit de test komt naar voren dat er veel javascript niet gebruikt wordt, dit word
 
 ## Cumulative Layout Shift (CLS)
 
+CLS geeft een indicatie in hoeverre de totale pagina verschuift terwijl alle content wordt geladen. Dit kan bijvoorbeeld komen doordat je met percentages werkt inplaats van vaste afmetingen.
+
+Deze site krijgt een score van 0,03 dat is een mooie score, alles onder de 0,1 voldoet aan de performance.
+
 ## First Contentful Paint (FCP)
 
 ## Speed Index (SI)
