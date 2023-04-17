@@ -11,6 +11,8 @@ Hieruit blijkt de performance niet goed is, 25 van de 100.
 
 ## Largest Contentful Paint (LCP)
 
+LCP geeft een indicatie hoelang het duurt voordat het grootste contentblok is weergegeven, dit kan een afbeelding, video, foto's en andere elementen die de meeste ruimte innemen.
+
 ## Cumulative Layout Shift (CLS)
 
 ## First Contentful Paint (FCP)
