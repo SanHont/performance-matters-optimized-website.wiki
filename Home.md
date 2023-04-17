@@ -1,9 +1,9 @@
-* :mag_right: [Analyse](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality/wiki/Analyse)
+* :mag_right: [Analyse](https://github.com/SanHont/performance-matters-optimized-website/wiki/Analyse)
 
-* :clipboard: [Ontwerpen](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen)
+* :clipboard: [Ontwerpen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Ontwerpen)
 
-* :wrench: [Bouwen](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen)
+* :wrench: [Bouwen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Bouwen)
 
-* :gem: [Integreren](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality/wiki/Integreren)
+* :gem: [Integreren](https://github.com/SanHont/performance-matters-optimized-website/wiki/Integreren)
 
-* :interrobang: [Testen](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality/wiki/Testen)
+* :interrobang: [Testen](https://github.com/SanHont/performance-matters-optimized-website/wiki/Testen)
