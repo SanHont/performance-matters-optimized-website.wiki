@@ -23,6 +23,10 @@ Deze site krijgt een score van 0,03 dat is een mooie score, alles onder de 0,1 v
 
 ## First Contentful Paint (FCP)
 
+FCP geeft een indicatie hoelang het duurt voordat de eerste inhoud van de pagina wordt getoond. Dit is een belangrijke indicator omdat het je de gebruiker niet wil laten dat de pagina niks doet.
+
+De website doet er 8,4 seconden over om de eerste inhoud te renderen, dit mag maximaal 2 seconden duren. Een suggestie is om in het html file om javascript te gebruiken ''defer'' neer te zetten, hierdoor wordt de javascript na de parsing geladen, dit zal al 1,2s opleveren in de performance.
+
 ## Speed Index (SI)
 
 ## Total Blocking Time (TBT)
