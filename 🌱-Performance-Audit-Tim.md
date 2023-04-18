@@ -36,3 +36,4 @@ De Nike site doet er in totaal 11,5s over om volledig te laden, dit is wel erg l
 
 ## Total Blocking Time (TBT)
 
+Het geeft een indicatie hoe lang de blokkade van een pagina bij het laden duurt. Wanneer er sprake is van een blokkade, duurt het langer voordat de website alle mogelijkheden heeft voor de gebruiker.
