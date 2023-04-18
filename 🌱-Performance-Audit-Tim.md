@@ -29,5 +29,10 @@ De website doet er 8,4 seconden over om de eerste inhoud te renderen, dit mag ma
 
 ## Speed Index (SI)
 
+SI geeft een indicatie hoe snel de pagina is geladen, dit wordt gecontroleerd doordat elke 100ms wordt gekeken hoever de pagina is geladen tot dat deze volledig is geladen. 
+
+De Nike site doet er in totaal 11,5s over om volledig te laden, dit is wel erg lang en kan door de bovenstaande tips versneld worden.
+
+
 ## Total Blocking Time (TBT)
 
