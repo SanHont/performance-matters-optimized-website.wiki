@@ -37,3 +37,5 @@ De Nike site doet er in totaal 11,5s over om volledig te laden, dit is wel erg l
 ## Total Blocking Time (TBT)
 
 Het geeft een indicatie hoe lang de blokkade van een pagina bij het laden duurt. Wanneer er sprake is van een blokkade, duurt het langer voordat de website alle mogelijkheden heeft voor de gebruiker.
+
+Er staan dubbele javascript modules, je dit verwijderd zal de laad tijd met 2,24 seconden sneller worden. Ook worden javascript functies aan oudere browsers mee gerenderd wat niet gebruikt wordt, dit kan voorkomen worden door deze functies niet in te laden op deze website, hier win je dan één seconden mee.
