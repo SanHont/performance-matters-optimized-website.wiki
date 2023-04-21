@@ -1,17 +1,21 @@
 # Performance Audit 17 - 04 - 2023
-Voor deze performance test heb ik de website van Artis gekozen. Ik heb deze website gekozen, omdat ik Artis wel leuk vind en het kwam als eerste in mij op.
+Voor deze performance test heb ik de website van Webflow gekozen. Ik heb deze website gekozen, omdat ik het wel relevant vind voor onze opleiding.
 
-Voor de perfomance test heb ik de website [PageSpeed Insights](https://pagespeed.web.dev/) gebruikt. Hier heb ik de URL van Artis in gezet en toen kwam er een test uitslag uit die gemakkelijk [hier](https://pagespeed.web.dev/analysis/https-www-artis-nl-nl/0d0bdo06iy?form_factor=mobile) terug te zien is. Uit de test kwam naar voren dat de website op mobiel niet heel goed presteert en een score heeft van 38%, en dat hij voor de evaluatie van de site-vitaliteit niet geslaagd is. 
+Voor de perfomance test heb ik de website [PageSpeed Insights](https://pagespeed.web.dev/) gebruikt. Hier heb ik de URL van Webflow in gezet en toen kwam er een test uitslag uit die gemakkelijk [hier](https://pagespeed.web.dev/analysis/https-pagespeed-web-dev-analysis-https-www-artis-nl-nl-0d0bdo06iy/nas74ooo6v?form_factor=mobile) terug te zien is. Uit de test kwam naar voren dat de website op mobiel niet heel goed presteert en een score heeft van 33%, en dat hij voor de evaluatie van de site-vitaliteit niet geslaagd is. 
 
-Echter is de website voor desktop wel een stuk beter en heeft het een score van 86% en is die voor de evaluatie van de site-vitaliteit wel geslaagd is.
-
+Echter is de website voor desktop wel een stuk beter en heeft het een score van 72% en is die voor de evaluatie van de site-vitaliteit wel geslaagd is.
 
 ## Largest Contentful Paint (LCP)
+LCP staat voor Largest Contentful Paint en het meet de tijd die het kost voordat het grootste element op een webpagina verschijnt. Dit is belangrijk omdat het de snelheid van het laden van de pagina beïnvloedt en hierdoor de gebruikerservaring kan verbeteren of verslechteren. Een goede LCP-score betekent dat de pagina snel genoeg laadt, zodat gebruikers niet lang hoeven te wachten om belangrijke informatie te zien. Webontwikkelaars kunnen de LCP verbeteren door afbeeldingen en video's te optimaliseren, de serverreactietijd te verminderen en een content delivery network (CDN) te gebruiken.
 
 ## Cumulative Layout Shift (CLS)
+CLS staat voor Cumulative Layout Shift en meet de stabiliteit van een webpagina tijdens het laden. Het meet de onverwachte verschuiving van elementen op de pagina, wat een negatieve impact kan hebben op de gebruikerservaring. Een lage CLS-score betekent dat de pagina stabiel en consistent blijft tijdens het laden, terwijl een hoge score aangeeft dat de pagina onstabiel is en dat de inhoud verschuift. Om de CLS te verbeteren, kunnen webontwikkelaars de grootte en positie van elementen op de pagina bepalen, zodat deze niet onverwacht verschuiven tijdens het laden.
 
 ## First Contentful Paint (FCP)
+First Contentful Paint (FCP) meet hoe snel de eerste inhoud van een webpagina verschijnt tijdens het laden en is een maatstaf voor de laadsnelheid van de pagina en de snelheid waarmee de gebruiker feedback krijgt van de website. Een lage FCP-score betekent dat de pagina snel laadt en de inhoud snel zichtbaar wordt, terwijl een hoge score aangeeft dat de pagina traag is en de gebruiker lang moet wachten voordat er inhoud verschijnt. Om de FCP te verbeteren, kunnen webontwikkelaars het gebruik van bronnen zoals afbeeldingen en scripts minimaliseren, caching toepassen en de serverreactietijd verminderen.
 
 ## Speed Index (SI)
+Speed Index (SI) is een maatstaf voor de algehele snelheid van een webpagina en meet hoe snel de inhoud van de pagina zichtbaar wordt voor de gebruiker tijdens het laden. Een lage SI-score betekent dat de pagina snel laadt en de inhoud snel zichtbaar wordt, terwijl een hoge score betekent dat de pagina langzaam laadt en de inhoud langzaam zichtbaar wordt. Om de SI-score te verbeteren, kunnen webontwikkelaars de laadtijd van de pagina verkorten door het gebruik van caching, het minimaliseren van de grootte van afbeeldingen en scripts, en door het gebruik van een content delivery network (CDN).
 
 ## Total Blocking Time (TBT)
+Total Blocking Time (TBT) meet hoeveel tijd een webpagina blokkerend gedrag vertoont, wat betekent dat de pagina tijdelijk niet reageert op de interacties van de gebruiker. Dit heeft invloed op de gebruikerservaring omdat het de tijd meet waarin de pagina niet bruikbaar is. Een lage TBT-score betekent dat de pagina snel reageert op de interacties van de gebruiker, terwijl een hoge score aangeeft dat de pagina traag is en niet goed reageert. Om TBT te verbeteren, kunnen webontwikkelaars de JavaScript-taken die blokkerend gedrag veroorzaken, opdelen in kleinere taken, de verwerkingstijd van JavaScript verminderen, en het aantal verzoeken aan de server verminderen.
