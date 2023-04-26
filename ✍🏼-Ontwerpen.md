@@ -10,3 +10,16 @@ Voordat wij zijn gaan bouwen hebben wij eerst schetsen gemaakt, we hebben veel v
 Daarnaast is er figma design ontwerp gemaakt, dit hebben wij gedaan zodat je precies kan zien hoe alles komt te staan. Dit maakt het makkelijk om het design te volgen tijdens het project. 
 
 <img width="907" alt="Scherm­afbeelding 2023-04-24 om 11 14 47" src="https://user-images.githubusercontent.com/62908209/233953352-38729224-d632-43ae-89ed-c12d4eb1f75f.png">
+
+
+***
+
+Na het figma bestand zijn wij begonnen met de opzet van het dashboard, tijdens dit proces kwamen wij erachter dat er te weinig ruimte was voor alle spelers. Daarom hebben wij een keuze gemaakt om de layout aan te passen:
+
+### Oude design
+
+> <img width="40%" alt="Scherm­afbeelding 2023-04-26 om 11 39 26" src="https://user-images.githubusercontent.com/62908209/234536287-6fe845e9-2232-4ad1-82f2-cd0445921750.png">
+
+### Nieuwe design
+> <img width="40%" alt="Scherm­afbeelding 2023-04-26 om 11 40 02" src="https://user-images.githubusercontent.com/62908209/234536478-c4272d69-7256-49d2-a62c-6f60664ff46f.png">
+
