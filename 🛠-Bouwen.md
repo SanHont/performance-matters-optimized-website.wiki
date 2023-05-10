@@ -27,5 +27,22 @@ Om er voor te zorgen dat de turnovers en blocks ook zichtbaar zijn moest ik in d
 Omdat deze in het json file in een string staan moet ik een ééntje toevoegen aan het einde.
 
 
+***
+
+### Gender 
+
+Om te laten zien of iemand een man/vrouw is er een if/else statement gebruikt, hier vergelijk ik of iemand een male/female en daarop een class toevoeg:
+
+```js
+<% if(players.gender === "M") { %>
+<span id="m"></span>
+<% } else { %>
+<span id="f"></span>
+<% } %>
+</div>
+<% }) %>
+
+```
+
 
 
