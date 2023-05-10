@@ -7,7 +7,7 @@ Tijdens het analyseren van de opdracht was een van de taken het maken van een te
 
 ***
 
-Tijdens het begin van de nieuwe sprint heb ik samen met Sander de opdracht door genomen en afspraken gemaakt, dit hebben wij opgeschreven op de team canvas. 
+Tijdens het begin van de nieuwe sprint hebben wij samen de opdracht door genomen en afspraken gemaakt, dit hebben wij opgeschreven op de team canvas. 
 
 Daarnaast hebben wij een projectboard aangemaakt op github waar wij de taken kunnen verdelen, dit hebben we gedaan doormiddel van issues die wij aanmaken. 
 
