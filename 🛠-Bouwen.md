@@ -18,6 +18,14 @@ Dit is gelukt doormiddel van een loop:
 
 ```
 
+Om er voor te zorgen dat de turnovers en blocks ook zichtbaar zijn moest ik in de if/else statement iets toevoegen, 
+
+```js
+ <% if (players.playerId===score.blockPlayers[1]) { %>
+```
+
+Omdat deze in het json file in een string staan moet ik een ééntje toevoegen aan het einde.
+
 
 
 
