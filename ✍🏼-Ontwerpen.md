@@ -23,3 +23,12 @@ Na het figma bestand zijn wij begonnen met de opzet van het dashboard, tijdens d
 ### Nieuwe design
 > <img width="40%" alt="Scherm­afbeelding 2023-04-26 om 11 40 02" src="https://user-images.githubusercontent.com/62908209/234536478-c4272d69-7256-49d2-a62c-6f60664ff46f.png">
 
+
+***
+
+Er is ook een ontwerp gemaakt voor het lichte contrast:
+
+<img width="50%" alt="Scherm­afbeelding 2023-05-10 om 09 54 29" src="https://github.com/SanHont/performance-matters-optimized-website/assets/62908209/468b7343-4020-45bf-901c-4d77a437de88">
+
+
+
