@@ -8,6 +8,8 @@
 
 * 🖲 [Testen](https://github.com/SanHont/performance-matters-optimized-website/wiki/🖲-Testen)
 
+* 💭 [Feedback](https://github.com/SanHont/performance-matters-optimized-website/wiki/💭-Feedback)
+
 * 🌱 [Performance Audit Sander](https://github.com/SanHont/performance-matters-optimized-website/wiki/🌱-Performance-Audit-Sander)
 
 * 🌱 [Performance Audit Tim](https://github.com/SanHont/performance-matters-optimized-website/wiki/🌱-Performance-Audit-Tim)
