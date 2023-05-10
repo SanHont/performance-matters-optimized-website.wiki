@@ -44,5 +44,12 @@ Om te laten zien of iemand een man/vrouw is er een if/else statement gebruikt, h
 
 ```
 
+***
+
+Voor de logo's van het team hebben wij hard images gebruikt, hierbij hebben wij een loading: lazy state meegegeven om te snelheid toch optimaal te houden tijdens het laden van de logo's. 
+
+
+
+
 
 
