@@ -9,13 +9,13 @@ Tim heeft het woord genomen tijdens het presenteren en heeft aan Tom uitgelegd w
 
 ***
 
-Tom was over het algemeen positief over het design en vond het mooi dat er een contrast button is, omdat het varieert kwa licht. De punten die beter kunnen:
+Tom was over het algemeen positief over het design en vond het mooi dat er een contrast button is, omdat het varieert kwa licht. De punten die verbetert kunnen worden zijn:
 
 - Card van spelers veranderen in een kolom onder elkaar
 - Wanneer er meerdere bijv: assist zijn dit met cijfertjes doen inplaats meer bullets (op dit moment)
 - Contrast score verbeteren + checken
 
-Volgende sprint zouden wij graag 
+Volgende sprint zouden wij graag score live willen in kunnen vullen, dit is gelijk waar het de volgende sprint over gaat.
 
 ***
 
