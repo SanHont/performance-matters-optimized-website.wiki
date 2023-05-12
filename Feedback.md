@@ -19,4 +19,11 @@ Volgende sprint zouden wij graag score live willen in kunnen vullen, dit is geli
 
 ***
 
+## Tim
+We hebben ook persoonlijke feedback aan elkaar gegeven aan het einde van de sprint:
+
+![IMG_2102 groot](https://github.com/SanHont/performance-matters-optimized-website/assets/62908209/bf3e1c61-8c2a-48a2-b700-b944097aa706)
+
+
+
 
