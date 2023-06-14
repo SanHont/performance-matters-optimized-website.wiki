@@ -14,3 +14,5 @@
 
 * 🌱 [Performance Audit Tim](https://github.com/SanHont/performance-matters-optimized-website/wiki/🌱-Performance-Audit-Tim)
 
+* 🤝 [Samenwerken](https://github.com/SanHont/performance-matters-optimized-website/wiki/Samenwerken)
+
