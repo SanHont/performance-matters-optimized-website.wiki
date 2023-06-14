@@ -24,6 +24,9 @@ We hebben ook persoonlijke feedback aan elkaar gegeven aan het einde van de spri
 
 ![IMG_2102 groot](https://github.com/SanHont/performance-matters-optimized-website/assets/62908209/bf3e1c61-8c2a-48a2-b700-b944097aa706)
 
+## Sander 
+![IMG_2297 groot](https://github.com/SanHont/performance-matters-optimized-website/assets/62908209/c8f78ab4-c8ca-4c2c-81e0-9f3a3c8eb4f9)
+
 <img width="80%" alt="Scherm­afbeelding 2023-05-12 om 11 18 26" src="https://github.com/SanHont/performance-matters-optimized-website/assets/62908209/940d62f8-9a53-4bfc-a3bb-0feced4dba65">
 
 
